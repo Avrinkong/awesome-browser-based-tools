@@ -101,6 +101,8 @@ This repository is maintained as a practical discovery list, not a paid director
 - [Webhook.site](https://webhook.site/) - Inspect incoming webhooks, HTTP requests, and callbacks.
 - [ReactionMetric](https://reactionmetric.com/) - Test reaction time and mouse double-click input directly in a browser.
 
+- [Zetrenoid](https://zetrenoid.com/) - Free browser-based data tools for CSV, Excel, Parquet, SQLite, and JSONL files with no signup. `privacy-first`
+
 ## Tool Directories and Discovery
 
 - [ToolKnit](https://toolknit.com) - Curated directory for practical online tools across categories. `directory`
