@@ -100,7 +100,7 @@ This repository is maintained as a practical discovery list, not a paid director
 - [DNS Checker](https://dnschecker.org/) - Global DNS propagation and lookup utility.
 - [Webhook.site](https://webhook.site/) - Inspect incoming webhooks, HTTP requests, and callbacks.
 - [ReactionMetric](https://reactionmetric.com/) - Test reaction time and mouse double-click input directly in a browser.
-- [Zetrenoid](https://zetrenoid.com/) - Free browser-based data tools for CSV, Excel, Parquet, SQLite, and JSONL files with no signup. `privacy-first`
+- [Zetrenoid](https://zetrenoid.com/) - Free browser-based data tools for CSV, Excel, Parquet, SQLite, and JSONL files with no signup.
 
 ## Tool Directories and Discovery
 
